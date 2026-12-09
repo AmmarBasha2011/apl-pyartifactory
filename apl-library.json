@@ -1,20 +1,20 @@
 {
-  "name": "pyartifactory",
-  "package": "PyArtifactory",
-  "version": "1.0.0",
-  "title": "مكتبة pyartifactory — مكتبة pyartifactory للغة APL للغة APL",
-  "description": "مكتبة pyartifactory للغة APL. كلمات عربية للغة APL تلف حزمة pyartifactory.",
-  "entry": "pyartifactory_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "PyArtifactory"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyartifactory"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyartifactory"
+ "name": "pyartifactory",
+ "package": "PyArtifactory",
+ "version": "1.0.0",
+ "title": "مكتبة pyartifactory للغة APL",
+ "description": "مكتبة pyartifactory للغة APL. كلمات عربية للغة APL تلف حزمة pyartifactory.",
+ "entry": "pyartifactory_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "PyArtifactory"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyartifactory"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyartifactory"
 }
