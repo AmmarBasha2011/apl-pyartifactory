@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة pyartifactory للغة APL
 
 مكتبة pyartifactory للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyartifactory`.
